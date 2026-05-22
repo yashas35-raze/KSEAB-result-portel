@@ -603,13 +603,4 @@ const filteredRows = data
     </div>
   );
 }
-const styles = {
-  info: {
-    fontSize: "18px",
-    margin: "5px 0",
-  },
-  subject: {
-    fontSize: "16px",
-    margin: "5px 0",
-  },
-};
+

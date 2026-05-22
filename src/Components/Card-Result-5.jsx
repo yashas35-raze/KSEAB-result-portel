@@ -84,6 +84,8 @@ export default function Card() {
         return "C";
       case marks <= 34 && marks >= 0:
         return "F";
+        default:
+          return "Invalid";
     }
   };
 
