@@ -1,11 +1,6 @@
-import logo from './logo.svg';
+
 import './App.css';
-
-
 import Router from './Components/Router';
-import ResultView from './Components/ResultView';
-import  Modal  from './Components/Modal'
-
 
 function App() {
   return (

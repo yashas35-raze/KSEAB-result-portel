@@ -2,9 +2,9 @@ import React, { useState } from "react";
 import {
   MDBBtn,
   MDBContainer,
-  MDBCard,
+  
   MDBCardBody,
-  MDBCardImage,
+ 
   MDBRow,
   MDBCol,
   MDBInput,
@@ -15,13 +15,13 @@ import {
   MDBNavbarBrand,
   MDBNavbarToggler,
   MDBNavbarNav,
-  MDBNavbarItem,
+ 
   MDBNavbarLink,
   MDBIcon,
   MDBCollapse
 } from 'mdb-react-ui-kit';
 import { Link } from "react-router-dom";
-import { Button, Navbar } from "react-bootstrap";
+
 
 
 function App() {

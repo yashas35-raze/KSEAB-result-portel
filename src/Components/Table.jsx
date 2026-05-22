@@ -306,14 +306,14 @@
 import React, { useEffect, useState } from "react";
 import { Button, Modal, Navbar, Nav, Form } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import { MDBBtn } from "mdb-react-ui-kit";
+
 
 export default function App() {
   const [data, setData] = useState([]);
-  const [filteredData, setFilteredData] = useState([]);
+  const [ setFilteredData] = useState([]);
   const [open, setOpen] = useState(false);
   const [selectedUser, setSelectedUser] = useState(null);
-  const [searchQuery, setSearchQuery] = useState("");
+  const [searchQuery] = useState("");
 
   useEffect(() => {
     const storedData = JSON.parse(localStorage.getItem("Result"));

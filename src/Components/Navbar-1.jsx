@@ -1,16 +1,14 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSearch } from "@fortawesome/free-solid-svg-icons";
-import { Navbar, Nav, Dropdown, Button } from "react-bootstrap";
-import { MDBBtn } from "mdb-react-ui-kit";
+import { Navbar, Nav,  Button } from "react-bootstrap";
+
 
 import { Link } from "react-router-dom";
-import Login from "./Login";
+
 
 export default function App() {
-  const buttonStyle = {
-    padding: "2px 6px",
-  };
+  
   const textStyle = {
     fontFamily: "Poppins, sans-serif",
     fontSize: "16px",

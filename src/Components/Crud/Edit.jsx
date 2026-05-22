@@ -635,17 +635,4 @@ export default function EditForm() {
   );
 }
 
-const inputStyle = {
-  width: "100%",
-  padding: "10px",
-  marginBottom: "10px",
-  borderRadius: "5px",
-  border: "1px solid #ccc",
-};
 
-const buttonStyle = {
-  width: "100%",
-  padding: "10px",
-  borderRadius: "5px",
-  marginTop: "10px",
-};
